@@ -12,7 +12,7 @@ Each team will produce a **deployed app + GitHub repo** demonstrating collaborat
 - Submit **one shared GitHub repository** per team.
 - In Canvas, submit:
   - A link to your **GitHub repo**.
-  - A link to your **deployed app** (add this under “Settings” → “About” → “Website” in your repo).
+  - (that includes ) A link to your **deployed app** (add this under “Settings” → “About” → “Website” in your repo).
 
 ---
 
@@ -52,7 +52,7 @@ Your deployed web app should include:
 - Display at least:
   - Game name
   - Link to each repo
-  - Link to source data
+  - Link to each game app
   - (+3 points) an image per game
 
 ### 3. Extra Feature (choose one)
